@@ -1,0 +1,98 @@
+<mxfile host="Electron" pages="2">
+  <diagram id="v3ZOhUH3NiES3ISYt-M6" name="Core loop">
+    <mxGraphModel dx="817" dy="486" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iTtVSc_cPP4gOdWVT69--5" edge="1" parent="1" source="iTtVSc_cPP4gOdWVT69--1" style="curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iTtVSc_cPP4gOdWVT69--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iTtVSc_cPP4gOdWVT69--1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Upgrade" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="iTtVSc_cPP4gOdWVT69--10" edge="1" parent="1" source="iTtVSc_cPP4gOdWVT69--2" style="curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iTtVSc_cPP4gOdWVT69--1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iTtVSc_cPP4gOdWVT69--2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Trade resources" vertex="1">
+          <mxGeometry height="80" width="80" x="280" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="iTtVSc_cPP4gOdWVT69--9" edge="1" parent="1" source="iTtVSc_cPP4gOdWVT69--3" style="curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iTtVSc_cPP4gOdWVT69--2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iTtVSc_cPP4gOdWVT69--3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Explore" vertex="1">
+          <mxGeometry height="80" width="80" x="440" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Page-1" id="d2tMB5Xyc7r7tcR2z2_H">
+    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-39" edge="1" parent="1" source="LL9AU3rhsUhagr1tyUsQ-16" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-16" parent="1" style="swimlane;swimlaneCorners=1;" value="Upkeep" vertex="1">
+          <mxGeometry height="280" width="280" x="-320" y="-80" as="geometry">
+            <mxRectangle height="30" width="100" x="20" y="-50" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-17" parent="LL9AU3rhsUhagr1tyUsQ-16" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Roll for initial resouces" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-41" edge="1" parent="1" source="LL9AU3rhsUhagr1tyUsQ-20" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-20" parent="1" style="swimlane;swimlaneCorners=1;" value="Explore" vertex="1">
+          <mxGeometry height="280" width="280" x="40" y="280" as="geometry">
+            <mxRectangle height="30" width="100" x="20" y="-50" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-43" edge="1" parent="LL9AU3rhsUhagr1tyUsQ-20" source="LL9AU3rhsUhagr1tyUsQ-21" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-21" parent="LL9AU3rhsUhagr1tyUsQ-20" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Roll for draw/ based on fuel" vertex="1">
+          <mxGeometry height="40" width="160" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-22" parent="LL9AU3rhsUhagr1tyUsQ-20" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="exchange for resouces" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-44" edge="1" parent="LL9AU3rhsUhagr1tyUsQ-20" source="LL9AU3rhsUhagr1tyUsQ-23" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-23" parent="LL9AU3rhsUhagr1tyUsQ-20" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="draw cards" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-46" edge="1" parent="1" source="LL9AU3rhsUhagr1tyUsQ-24" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-24" parent="1" style="swimlane;swimlaneCorners=1;" value="2e Main Phase" vertex="1">
+          <mxGeometry height="280" width="280" x="-320" y="280" as="geometry">
+            <mxRectangle height="30" width="100" x="20" y="-50" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-37" parent="LL9AU3rhsUhagr1tyUsQ-24" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Purchase upgrades" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-38" parent="LL9AU3rhsUhagr1tyUsQ-24" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Trade" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-40" edge="1" parent="1" source="LL9AU3rhsUhagr1tyUsQ-28" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LL9AU3rhsUhagr1tyUsQ-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-28" parent="1" style="swimlane;swimlaneCorners=1;" value="Main Phase" vertex="1">
+          <mxGeometry height="280" width="280" x="40" y="-80" as="geometry">
+            <mxRectangle height="30" width="100" x="20" y="-50" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-30" parent="LL9AU3rhsUhagr1tyUsQ-28" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Purchase upgrades" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="LL9AU3rhsUhagr1tyUsQ-31" parent="LL9AU3rhsUhagr1tyUsQ-28" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Trade" vertex="1">
+          <mxGeometry height="40" width="150" x="65" y="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
